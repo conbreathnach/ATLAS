@@ -18,9 +18,9 @@ Grab the installer from [**Releases**](../../releases/latest):
 
 | Platform | File | Notes |
 |---|---|---|
-| **Windows** | `…_x64-setup.exe` | Available now. SmartScreen may prompt for unsigned apps: **More info → Run anyway** |
+| **Windows** | `…_x64-setup.exe` | One installer; includes the required runtimes. SmartScreen may prompt for unsigned apps: **More info → Run anyway** |
 
-Then launch ATLAS. There is nothing else to install: no Ollama, no Docker, no Python, no server.
+Then launch ATLAS. The installer uses the existing WebView2 runtime when available and installs it from its bundled offline installer only when needed. There is no separate runtime setup, Ollama, Docker, Python, or server to install.
 
 ### 2. Add a model
 
